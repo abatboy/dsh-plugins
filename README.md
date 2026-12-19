@@ -1,5 +1,7 @@
 # dsh-plugins
 
+English | [中文](README.zh-CN.md)
+
 Open-source [DeepSeek Harness (DSH)](https://github.com/deepseek-ai) plugin bundles
 built and used by [@abatboy](https://github.com/abatboy). Each plugin is a
 self-contained Cordis bundle: zero third-party dependencies, no build step, pure
