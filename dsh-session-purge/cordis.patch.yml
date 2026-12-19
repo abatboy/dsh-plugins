@@ -1,0 +1,5 @@
+# DSH bundle layer: one Host row, whose package also ships the Web client half.
+# The row carries no config; the feature has no tunables.
+- insert:
+    - id: dsh-session-purge
+      name: '@local/dsh-session-purge'

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Trash bin with an erase cross">
+  <g fill="none" stroke="#bf4636" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 11.5H27"/>
+    <path d="M15 11.5V9.6C15 8.6 15.9 7.8 17 7.8H19C20.1 7.8 21 8.6 21 9.6V11.5"/>
+    <path d="M10.6 11.5L12.2 27.4C12.3 28.6 13.3 29.5 14.5 29.5H21.5C22.7 29.5 23.7 28.6 23.8 27.4L25.4 11.5"/>
+    <path d="M15.6 16.4L20.4 23.6"/>
+    <path d="M20.4 16.4L15.6 23.6"/>
+  </g>
+</svg>

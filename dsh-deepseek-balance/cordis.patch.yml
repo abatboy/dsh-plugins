@@ -1,0 +1,6 @@
+# DSH bundle layer: one Host row, whose package also ships the Web client half.
+# The row carries no config; the official tariff ships in index.js and is
+# overridden by an id-targeted row in the user's own profile patch layer.
+- insert:
+    - id: dsh-deepseek-balance
+      name: '@local/dsh-deepseek-balance'

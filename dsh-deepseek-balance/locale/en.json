@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek balance",
+    "description": "Shows the DeepSeek topped-up balance in the composer stats row; hover or focus it to see this session's cost, computed from official prices and real token usage."
+  }
+}

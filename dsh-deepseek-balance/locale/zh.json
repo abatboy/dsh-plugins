@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek 余额",
+    "description": "在输入框统计行显示 DeepSeek 充值余额，悬停或键盘聚焦查看本次会话花费（按官方价目与真实 token 用量计算）。"
+  }
+}

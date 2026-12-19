@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session purge",
+    "description": "Adds a permanent-delete action below Archive in the session menu; purges every trace of the session and confirms associated files before deleting them.",
+    "detail": "docs/DETAIL.md"
+  }
+}
